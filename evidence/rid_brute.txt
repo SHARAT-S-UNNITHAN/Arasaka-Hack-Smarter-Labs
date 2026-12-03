@@ -1,0 +1,3 @@
+SMB                      10.0.21.178     445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      10.0.21.178     445    DC01             [+] hacksmarter.local\: 
+SMB                      10.0.21.178     445    DC01             [-] Error connecting: LSAD SessionError: code: 0xc0000022 - STATUS_ACCESS_DENIED - {Access Denied} A process has requested access to an object but has not been granted those access rights.

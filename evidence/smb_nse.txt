@@ -1,0 +1,13 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-03 13:21 +0530
+Nmap scan report for 10.0.21.178
+Host is up (0.24s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Nmap done: 1 IP address (1 host up) scanned in 16.67 seconds

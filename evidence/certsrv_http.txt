@@ -1,0 +1,3 @@
+--- http://10.0.21.178/certsrv/ ---
+--- http://10.0.21.178/certsrv/Default.asp ---
+--- https://10.0.21.178/certsrv/ ---

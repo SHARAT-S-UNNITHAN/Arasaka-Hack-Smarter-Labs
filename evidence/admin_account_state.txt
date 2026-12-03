@@ -1,0 +1,3 @@
+LDAP                     10.0.21.178     389    DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:hacksmarter.local) (signing:None) (channel binding:Never) 
+LDAP                     10.0.21.178     389    DC01             [+] hacksmarter.local\soulkiller.svc:f4ab68f27303bcb4024650d8fc5f973a 
+LDAP                     10.0.21.178     389    DC01             [+] Response for object: CN=Administrator,CN=Users,DC=hacksmarter,DC=local

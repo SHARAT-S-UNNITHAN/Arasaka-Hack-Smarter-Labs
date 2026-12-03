@@ -1,0 +1,10 @@
+SMB                      10.0.21.178     445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      10.0.21.178     445    DC01             [+] hacksmarter.local\Administrator:4366ec0f86e29be2a4a5e87a1ba922ec (Pwn3d!)
+SMB                      10.0.21.178     445    DC01             [*] Enumerated shares
+SMB                      10.0.21.178     445    DC01             Share           Permissions     Remark
+SMB                      10.0.21.178     445    DC01             -----           -----------     ------
+SMB                      10.0.21.178     445    DC01             ADMIN$          READ,WRITE      Remote Admin
+SMB                      10.0.21.178     445    DC01             C$              READ,WRITE      Default share
+SMB                      10.0.21.178     445    DC01             IPC$            READ            Remote IPC
+SMB                      10.0.21.178     445    DC01             NETLOGON        READ,WRITE      Logon server share 
+SMB                      10.0.21.178     445    DC01             SYSVOL          READ,WRITE      Logon server share 

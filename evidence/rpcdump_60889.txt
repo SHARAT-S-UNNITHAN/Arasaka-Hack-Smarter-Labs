@@ -1,0 +1,6 @@
+usage: rpcdump.py [-h] [-debug] [-ts] [-target-ip ip address]
+                  [-port [destination port]] [-hashes LMHASH:NTHASH]
+                  target
+rpcdump.py: error: argument -port: invalid choice: '60889' (choose from '135', '139', '443', '445', '593')
+Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
+

@@ -1,0 +1,9 @@
+Certipy v5.1.0 - by Oliver Lyak (ly4k)
+
+[*] Certificate identities:
+[*]     SAN UPN: 'administrator@hacksmarter.local'
+[*] Using principal: 'administrator@hacksmarter.local'
+[*] Trying to get TGT...
+[-] Got error while trying to request TGT: Kerberos SessionError: KDC_ERR_KEY_EXPIRED(Password has expired; change password to reset)
+[-] Use -debug to print a stacktrace
+[-] See the wiki for more information

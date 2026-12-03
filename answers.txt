@@ -1,0 +1,86 @@
+ARASAKA / HACKSMARTER DC01 - ANSWER KEY
+Target: 10.0.21.178 (DC01.hacksmarter.local, HACKSMARTER.LOCAL)
+Date:   2026-12-03
+Note:   No room questions were supplied. The lab objective was full domain
+        compromise; the flag and the credentials/hashes below were verified
+        live.
+
+QUESTION / TASK                                      ANSWER
+--------------------------------------------------------------------------------
+Starting credential (assumed breach)                 faraday : hacksmarter123
+  Source: lab brief; verified with nxc smb (evidence/creds_faraday.txt)
+
+Kerberoastable service account                       alt.svc
+  Source: GetUserSPNs.py output (evidence/kerberoast.txt)
+  SPN: AI/blackwall.hacksmarter.local
+
+alt.svc password                                     babygirl1
+  Source: hashcat -m 13100 against rockyou.txt
+          (evidence/kerberoast_cracked.txt)
+
+First ACL abuse                                      alt.svc --GenericAll--> Yorinobu
+  Source: BloodHound JSON, ACE from SID ...-1113
+          (evidence/bloodhound_*_users.json)
+
+Second ACL abuse                                     Yorinobu --GenericWrite--> Soulkiller.svc
+  Source: BloodHound JSON, ACE from SID ...-1117
+          (evidence/bloodhound_*_users.json)
+
+Yorinobu password after reset                        Pwned123!
+  Source: net rpc password + nxc smb verification
+          (evidence/reset_yorinobu.txt, yorinobu_verify.txt)
+
+Soulkiller.svc NT hash                               f4ab68f27303bcb4024650d8fc5f973a
+  Source: certipy shadow auto (evidence/certipy_shadow_soulkiller.txt)
+
+Vulnerable AD CS template                            AI_Takeover (ESC1)
+  Source: certipy find (evidence/certipy_find.txt)
+
+CA name                                              hacksmarter-DC01-CA
+  Source: certipy find (evidence/certipy_find.txt)
+
+Administrator NT hash                                4366ec0f86e29be2a4a5e87a1ba922ec
+  Source: secretsdump -just-dc (evidence/dcsync.ntds,
+          evidence/admin_hash_line.txt)
+
+Domain Admin proof                                   WinRM and SMB return "Pwn3d!"
+  Source: nxc winrm/smb with Administrator hash
+          (evidence/winrm_admin.txt, evidence/smb_admin.txt)
+
+root flag                                            fcf1dd0f08d1068a2f151fd2ec5ecf05
+  Source: C:\Users\Administrator\Desktop\root.txt
+          (evidence/root_flag.txt, evidence/root.txt)
+
+user flag                                            none found on this host
+  Source: recursive search under C:\Users only found root.txt
+          (evidence/flag_search.txt)
+
+--------------------------------------------------------------------------------
+CLEANUP / STATE CHANGES
+--------------------------------------------------------------------------------
+- Removed faraday from Domain Admins after DCSync.
+  Verified members afterwards: Administrator, the_emperor.
+  Evidence: cleanup_faraday_da.txt, domain_admins_after_cleanup.txt
+
+- Certipy restored the Shadow Credential it added to Soulkiller.svc.
+  Evidence: certipy_shadow_soulkiller.txt ("Restoring the old Key Credentials")
+
+- Yorinobu's password was changed to Pwned123! and could not be restored
+  because the original password is unknown. This is documented in the
+  walkthrough.
+
+- Certificate requests (IDs 4, 5, 6) remain on the CA. They were not revoked.
+  Revocation would require CA manager access and was not necessary for the lab.
+
+- No files were uploaded to the target and no persistence was installed.
+
+--------------------------------------------------------------------------------
+UNVERIFIED / BLOCKED
+--------------------------------------------------------------------------------
+- No room questions were supplied, so there is no question-by-question answer
+  set beyond the objective and the flag above.
+- The lab's public starting credential was used (faraday:hacksmarter123). It
+  was verified live, but it did not come from the target itself.
+- AD CS web enrollment (ESC8) was disabled, so that path was not tested.
+- The Administrator password is expired; PKINIT failed with
+  KDC_ERR_KEY_EXPIRED. LDAP Schannel was used instead.

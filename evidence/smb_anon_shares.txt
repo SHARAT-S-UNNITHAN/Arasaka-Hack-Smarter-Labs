@@ -1,0 +1,9 @@
+--- NETLOGON ---
+Anonymous login successful
+tree connect failed: NT_STATUS_ACCESS_DENIED
+--- SYSVOL ---
+Anonymous login successful
+tree connect failed: NT_STATUS_ACCESS_DENIED
+--- IPC$ ---
+Anonymous login successful
+NT_STATUS_ACCESS_DENIED listing \*

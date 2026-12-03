@@ -1,0 +1,21 @@
+2026-12-03T13:31:46.034563+0530 INFO Starting enumeration for domain: hacksmarter.local
+2026-12-03T13:31:46.034867+0530 INFO std: Performing General Enumeration against: hacksmarter.local...
+2026-12-03T13:31:46.509971+0530 ERROR No answer for DNSSEC query for hacksmarter.local
+2026-12-03T13:31:47.227294+0530 INFO 	 SOA dc01.hacksmarter.local 10.0.21.178
+2026-12-03T13:31:47.941345+0530 INFO 	 NS dc01.hacksmarter.local 10.0.21.178
+2026-12-03T13:31:49.142888+0530 INFO 	 A hacksmarter.local 10.0.21.178
+2026-12-03T13:31:50.325721+0530 INFO Enumerating SRV Records
+2026-12-03T13:31:51.042395+0530 INFO 	 SRV _kerberos._udp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 88
+2026-12-03T13:31:51.054082+0530 INFO 	 SRV _gc._tcp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 3268
+2026-12-03T13:31:51.056677+0530 INFO 	 SRV _kerberos._tcp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 88
+2026-12-03T13:31:51.058748+0530 INFO 	 SRV _ldap._tcp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 389
+2026-12-03T13:31:52.007368+0530 INFO 	 SRV _ldap._tcp.dc._msdcs.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 389
+2026-12-03T13:31:52.013029+0530 INFO 	 SRV _ldap._tcp.ForestDNSZones.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 389
+2026-12-03T13:31:52.013681+0530 INFO 	 SRV _ldap._tcp.pdc._msdcs.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 389
+2026-12-03T13:31:52.222564+0530 INFO 	 SRV _kerberos._tcp.dc._msdcs.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 88
+2026-12-03T13:31:52.250213+0530 INFO 	 SRV _ldap._tcp.gc._msdcs.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 3268
+2026-12-03T13:31:52.250328+0530 INFO 	 SRV _kpasswd._tcp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 464
+2026-12-03T13:31:52.250368+0530 INFO 	 SRV _kpasswd._udp.hacksmarter.local dc01.hacksmarter.local 10.0.21.178 464
+2026-12-03T13:31:52.253941+0530 INFO 11 Records Found
+2026-12-03T13:31:52.254125+0530 INFO Completed enumeration for domain: hacksmarter.local
+

@@ -1,0 +1,4 @@
+SMB                      10.0.21.178     445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      10.0.21.178     445    DC01             [+] hacksmarter.local\: 
+SMB                      10.0.21.178     445    DC01             [-] Error enumerating shares: STATUS_ACCESS_DENIED
+SMB                      10.0.21.178     445    DC01             [-] [REMOVED] Arg moved to the ldap protocol

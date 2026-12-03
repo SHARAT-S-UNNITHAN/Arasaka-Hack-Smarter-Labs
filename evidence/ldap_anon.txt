@@ -1,0 +1,15 @@
+# extended LDIF
+#
+# LDAPv3
+# base <dc=hacksmarter,dc=local> with scope subtree
+# filter: (objectClass=person)
+# requesting: sAMAccountName cn description mail 
+#
+
+# search result
+search: 2
+result: 1 Operations error
+text: 000004DC: LdapErr: DSID-0C090C21, comment: In order to perform this opera
+ tion a successful bind must be completed on the connection., data 0, v4f7c
+
+# numResponses: 1

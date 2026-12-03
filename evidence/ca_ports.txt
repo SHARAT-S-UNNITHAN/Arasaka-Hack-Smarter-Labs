@@ -1,0 +1,17 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-03 13:33 +0530
+Nmap scan report for 10.0.21.178
+Host is up, received user-set (0.24s latency).
+
+PORT      STATE    SERVICE REASON
+80/tcp    filtered http    no-response
+443/tcp   filtered https   no-response
+49664/tcp open     unknown syn-ack
+49665/tcp filtered unknown no-response
+49666/tcp filtered unknown no-response
+49667/tcp filtered unknown no-response
+49668/tcp open     unknown syn-ack
+49669/tcp filtered unknown no-response
+49670/tcp filtered unknown no-response
+58084/tcp open     unknown syn-ack
+
+Nmap done: 1 IP address (1 host up) scanned in 20.25 seconds

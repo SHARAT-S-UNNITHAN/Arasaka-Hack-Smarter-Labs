@@ -1,0 +1,9 @@
+--- smb ---
+SMB                      10.0.21.178     445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:hacksmarter.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      10.0.21.178     445    DC01             [+] hacksmarter.local\alt.svc:babygirl1 
+--- winrm ---
+WINRM                    10.0.21.178     5985   DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:hacksmarter.local) 
+WINRM                    10.0.21.178     5985   DC01             [-] hacksmarter.local\alt.svc:babygirl1
+--- rdp ---
+RDP                      10.0.21.178     3389   DC01             [*] Windows 10 or Windows Server 2016 Build 20348 (name:DC01) (domain:hacksmarter.local) (nla:True)
+RDP                      10.0.21.178     3389   DC01             [+] hacksmarter.local\alt.svc:babygirl1 

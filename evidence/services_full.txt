@@ -1,0 +1,31 @@
+# Nmap 7.991 scan initiated Thu Dec  3 13:47:40 2026 as: /usr/lib/nmap/nmap --privileged -e tun1 -Pn -sV --version-light -p 53,88,135,139,389,445,464,593,636,3268,3269,3389,5985,9389,49664,49668,58084,60842,60843,60854,60870,60889 -oN evidence/services_full.txt 10.0.21.178
+Nmap scan report for 10.0.21.178
+Host is up (0.24s latency).
+
+PORT      STATE SERVICE       VERSION
+53/tcp    open  domain        Simple DNS Plus
+88/tcp    open  kerberos-sec  Microsoft Windows Kerberos (server time: 2026-12-03 08:17:52Z)
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp   open  ldap          Microsoft Windows Active Directory LDAP (Domain: hacksmarter.local, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds?
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp   open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: hacksmarter.local, Site: Default-First-Site-Name)
+3268/tcp  open  ldap          Microsoft Windows Active Directory LDAP (Domain: hacksmarter.local, Site: Default-First-Site-Name)
+3269/tcp  open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: hacksmarter.local, Site: Default-First-Site-Name)
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9389/tcp  open  adws?
+49664/tcp open  unknown
+49668/tcp open  unknown
+58084/tcp open  unknown
+60842/tcp open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+60843/tcp open  unknown
+60854/tcp open  unknown
+60870/tcp open  unknown
+60889/tcp open  unknown
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec  3 13:48:13 2026 -- 1 IP address (1 host up) scanned in 32.68 seconds
